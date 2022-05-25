@@ -1,1 +1,1 @@
-Welcome to the Chinh-Chien-React wiki!
+Ghi chú về HTML, CSS, Javascript
